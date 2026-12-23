@@ -213,7 +213,7 @@ A few tools are being used to encourage and measure conformance to this standard
 .. _configuration file: https://github.com/openedx/edx-lint/blob/master/edx_lint/files/commitlint.config.js
 .. _squash!: https://git-scm.com/docs/git-commit#Documentation/git-commit.txt-code--squashltcommitgtcode
 .. _fixup!: https://git-scm.com/docs/git-commit#Documentation/git-commit.txt-code--fixupamendrewordltcommitgtcode
-.. _conventional_commits command: https://github.com/openedx/repo-tools/tree/master/edx_repo_tools/conventional_commits
+.. _conventional_commits command: https://github.com/openedx/repo-tools/tree/master/src/edx_repo_tools/conventional_commits
 
 
 Open Issues

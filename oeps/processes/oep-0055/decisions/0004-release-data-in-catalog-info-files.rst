@@ -58,7 +58,7 @@ Consequences
 
 * :ref:`OEP-2 Repository Metadata` will be marked as superseded as it contains no more useful data.
 
-* `Tooling related to the release <https://github.com/openedx/repo-tools/tree/master/edx_repo_tools/release>`_ will need to be updated.
+* `Tooling related to the release <https://github.com/openedx/repo-tools/tree/master/src/edx_repo_tools/release>`_ will need to be updated.
 
 * Useful release data in the current ``openedx.yaml`` files will need to be migrated to the relevant catalog-info.yaml files.
 
